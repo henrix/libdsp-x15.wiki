@@ -5,8 +5,12 @@ This wiki covers my following two projects parts:
 2. Create library to make use of C66x DSPs (integrated in AM5728)
 
 ## Table of Contents
-* Project overview
-* Build instructions
-* Audio card driver development
-* DSP library development
-* DSP library API Reference
+* Project Overview
+* Build Instructions
+* Audio Card Driver Development
+* DSP Library Development
+* DSP Library API Reference
+
+## References
+* Audio Card Driver Development on [GitHub](https://github.com/henrix/beagle-linux)
+* DSP Library (libdsp-x15) Development on [GitHub](https://github.com/henrix/libdsp-x15)
