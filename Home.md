@@ -8,8 +8,8 @@ This wiki covers my following two projects parts:
 * [[Project Overview|Project Overview]]
 * [[Build Instructions|Build Instructions]]
 * [[Audio Card Driver Development|Audio Card Driver Development]]
-* [[DSP Library Development|DSP Library Development]]
-* [[DSP Library API Reference|DSP Library API Reference]]
+* [[DSP Library (libdsp-x15) Development|DSP Library Development]]
+* [[DSP Library (libdsp-x15) API Reference|DSP Library API Reference]]
 * [[Realtime Spectrum Plot Demo App using FFT|Realtime Spectrum Plot Demo App]]
 * [[Multichannel Crossover Demo|Multichannel Crossover Demo]]
 
