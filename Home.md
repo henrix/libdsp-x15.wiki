@@ -14,6 +14,7 @@ This wiki covers my following two projects parts:
 * [[Multichannel Crossover Demo|Multichannel Crossover Demo]]
 
 ## References
+* Official Google Summer of Code [project page](https://summerofcode.withgoogle.com/organizations/4817552005922816/#5807138232336384)
 * Audio Card Driver Development on [GitHub](https://github.com/henrix/beagle-linux)
 * DSP Library (libdsp-x15) Development on [GitHub](https://github.com/henrix/libdsp-x15)
 * CTAG face2|4 Audio Card [Website](http://www.creative-technologies.de/linux-based-low-latency-multichannel-audio-system-2/)
