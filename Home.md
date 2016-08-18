@@ -10,7 +10,12 @@ This wiki covers my following two projects parts:
 * [[Audio Card Driver Development|Audio Card Driver Development]]
 * [[DSP Library Development|DSP Library Development]]
 * [[DSP Library API Reference|DSP Library API Reference]]
+* [[Realtime Spectrum Plot Demo App using FFT|Realtime Spectrum Plot Demo App]]
+* [[Multichannel Crossover Demo|Multichannel Crossover Demo]]
 
 ## References
 * Audio Card Driver Development on [GitHub](https://github.com/henrix/beagle-linux)
 * DSP Library (libdsp-x15) Development on [GitHub](https://github.com/henrix/libdsp-x15)
+* CTAG face2|4 Audio Card [Website](http://www.creative-technologies.de/linux-based-low-latency-multichannel-audio-system-2/)
+* CTAG face2|4 Audio Card on [Hackaday.io](https://hackaday.io/project/9634-linux-based-low-latency-multichannel-audio-system)
+* BeagleBoard GSoC 2016 Projects on [eLinux](http://elinux.org/BeagleBoard/GSoC/2016_Projects#Project:_Porting_the_CTAG_face2.7C4_multichannel_soundcard_drivers_to_BeagleBoard-X15_.28AM5728_SoC.29._Create_library_to_make_use_of_AM5728_DSPs_.28C66x.29.)
