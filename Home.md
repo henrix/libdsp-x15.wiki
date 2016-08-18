@@ -1,4 +1,4 @@
-# Welcome to my Google Summer of Code 2016 wiki!
+# Welcome to my Google Summer of Code 2016 Wiki!
 This wiki covers my project "Improving the CTAG face2|4 Audio System" and is separated in the following two project parts:
 
 1. Porting the CTAG face2|4 Audio Card drivers to BeagleBoard-X15 (AM5728)
