@@ -7,6 +7,6 @@ This wiki covers my following two projects parts:
 ## Table of Contents
 * Project overview
 * Build instructions
-* API Reference
 * Audio card driver development
 * DSP library development
+* DSP library API Reference
