@@ -5,3 +5,4 @@ In the future I want to extend and improve my DSP library to offer more DSP oper
 * Eurorack modular synth modul based on BeagleBoard-X15 and CTAG face2|4 Audio Card with LCD for audio hacking
 * Convolution reverb via FFT
 * Additive synth via IFFT (user can draw spectral lines with graphical editor which a transformed to time domain via IFFT)
+  * Currently SDL1 has beed used for GUIs (which is very uncomfortable) because QT in connection with OpenCL leads to a [runtime error](https://e2e.ti.com/support/embedded/linux/f/354/p/532767/1939863). In the future I want to fix this to create fancy GUIs more easily.
