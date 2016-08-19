@@ -1,1 +1,1 @@
-For demonstration purposes a realtime spectrum plot based on Jack Audio Connection Kit (JACK) and SDL1 has been created.
+For demonstration purposes a realtime spectrum plot based on Jack Audio Connection Kit (JACK) and SDL1 has been created. JACK is configured to use 512 input samples. 
