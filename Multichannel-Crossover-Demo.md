@@ -10,4 +10,4 @@ As a test input signal a generated sine with a frequency of 1000 Hz has been use
 A plot of the the test can be found [here](https://github.com/henrix/libdsp-x15/blob/master/test/filter_biquad_test.pdf).
 
 **Problem with realtime audio input**<br/>
-Currently the demo app works with a generated input signal only. If JACK is used for realtime audio input, the output of the biquad filter is wrong. This is one issue I want to fix in the future.
+Currently the demo app works with a generated input signal only. If JACK is used for realtime audio input, the output of the biquad filter is wrong. This is one [issue](https://github.com/henrix/libdsp-x15/issues/2) I want to fix in the future.
