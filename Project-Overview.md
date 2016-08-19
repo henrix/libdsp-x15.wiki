@@ -1,4 +1,6 @@
 ## [[Audio Card Driver Development|Audio Card Driver Development]]
+* References:
+  * [Forked Linux Kernel](https://github.com/henrix/beagle-linux)
 
 ## [[DSP Library (libdsp-x15) Development|DSP Library (libdsp-x15) Development]]
 * References:
