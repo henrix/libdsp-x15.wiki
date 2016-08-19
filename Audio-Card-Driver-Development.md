@@ -1,6 +1,4 @@
-# [CTAG face2|4 Audio Card driver development](https://github.com/henrix/beagle-linux)
-
-For audio card driver development, the [official BeagleBoard Linux kernel](https://github.com/beagleboard/linux) has been forked and extended.<br/>
+For audio card driver development, the [official BeagleBoard Linux kernel](https://github.com/beagleboard/linux) has been [forked](https://github.com/henrix/beagle-linux) and extended.<br/>
 The main components of the driver are:
 * [ASoC Machine Driver](https://github.com/henrix/beagle-linux/blob/4.1/sound/soc/davinci/davinci-ctag-face-2-4.c) (glues together the digital audio interfaces of the CPU and audio codec)
 * [Device Tree](https://github.com/henrix/beagle-linux/blob/4.1/arch/arm/boot/dts/am57xx-beagle-x15-ctag.dts) (configures and loads required kernel modules (e.g. SPI, McASP, ...))<br/>
