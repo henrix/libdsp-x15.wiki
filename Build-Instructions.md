@@ -1,12 +1,12 @@
 # **Prerequisites**
 
-## Kernel / Audio Card Driver Compilation
+## [[CTAG face2&#124;4 Audio Card Driver|Audio Card Driver Development]]
 * See [CTAG face2|4 Kernel Compilation Guide](https://github.com/ctag-fh-kiel/ctag-face-2-4/blob/master/docs/Kernel_Compilation_Guide.md)
 
-## libdsp-x15 (only compatible with BeagleBoard-X15)
+## [[libdsp-x15|DSP Library (libdsp-x15) Development]]
   * Default [Debian Images](https://rcn-ee.com/rootfs/bb.org/testing/) of BeagleBoard already include all required build tools (e.g. g++, opencl, ...). Make sure you get an image before June 2016 (e.g. [2016-05-13 LXQT 4GB](https://rcn-ee.com/rootfs/bb.org/testing/2016-05-13/lxqt-4gb/bbx15-debian-8.4-lxqt-4gb-armhf-2016-05-13-4gb.img.xz)) which is based on Linux 4.1 (OpenCL is not ported to 4.4 yet, thus libdsp-x15 can not be used).
 
-## Realtime Spectrum Plot Demo App
+## [[Realtime Spectrum Plot Demo App|Realtime Spectrum Plot Demo App]]
   * Building JACK (without d-bus):
     1. ``` git clone git://github.com/jackaudio/jack2.git --depth 1 ```
     2. ``` cd jack2 ```
@@ -21,5 +21,5 @@
     9. ``` sudo reboot ```
   * SDL1 (libsdl1-dev (available in official Debian repo))
 
-## Multichannel Crossover Demo
+## [[Multichannel Crossover Demo App|Multichannel Crossover Demo]]
   * JACK (see above)
