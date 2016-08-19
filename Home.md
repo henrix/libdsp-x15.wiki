@@ -12,6 +12,7 @@ This wiki covers my project "Improving the CTAG face2|4 Audio System" and is sep
 * [DSP Library (libdsp-x15) API Reference](https://henrix.github.io/libdsp-x15/html/)
 * [[Realtime Spectrum Plot Demo App using FFT|Realtime Spectrum Plot Demo App]]
 * [[Multichannel Crossover Demo|Multichannel Crossover Demo]]
+* [[Future Work|Future Work]]
 
 ## References
 * Official Google Summer of Code [Project Page](https://summerofcode.withgoogle.com/organizations/4817552005922816/#5807138232336384)
