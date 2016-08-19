@@ -1,10 +1,10 @@
-# [CTAG face2|4 Audio Card driver development](https://github.com/henrix/beagle-linux)
+# [[Audio Card Driver Development|Audio Card Driver Development]]
 
-# [BeagleBoard-X15 DSP library (libdsp-x15) development](https://github.com/henrix/libdsp-x15/tree/master/code/libdsp-x15)
+# [[DSP Library (libdsp-x15) Development|DSP Library (libdsp-x15) Development]]
 * References:
   * [TI OpenCL Manual](http://downloads.ti.com/mctools/esd/docs/opencl/index.html)
   * [TI DSPLIB](http://www.google.com/url?q=http%3A%2F%2Fwww.ti.com%2Flit%2Fug%2Fspru657c%2Fspru657c.pdf&sa=D&sntz=1&usg=AFQjCNHrZqjkvaFdKwMdP3GTShZBWhJdzQ)
 
-# [Realtime Spectrum Plot Demo App](https://github.com/henrix/libdsp-x15/tree/master/code/demo-libdsp-x15)
+# [[Realtime Spectrum Plot Demo using FFT|Realtime Spectrum Plot Demo App]]
 
-# [Multichannel Crossover Demo App](https://github.com/henrix/libdsp-x15/tree/master/code/demo-multichannel-crossover)
+# [[Multichannel Crossover Demo|Multichannel Crossover Demo]]
