@@ -1,11 +1,7 @@
 ## [[Audio Card Driver Development|Audio Card Driver Development]]
-* References:
-  * [Forked Linux Kernel](https://github.com/henrix/beagle-linux)
+Before Google Summer of Code the [CTAG face2|4 Audio Card](http://www.creative-technologies.de/linux-based-low-latency-multichannel-audio-system-2/) could be only used with a BeagleBone Black/Green. In my GSoC project I successfully ported the audio card driver to BeagleBoard-X15.
 
 ## [[DSP Library (libdsp-x15) Development|DSP Library (libdsp-x15) Development]]
-* References:
-  * [TI OpenCL Manual](http://downloads.ti.com/mctools/esd/docs/opencl/index.html)
-  * [TI DSPLIB](http://www.google.com/url?q=http%3A%2F%2Fwww.ti.com%2Flit%2Fug%2Fspru657c%2Fspru657c.pdf&sa=D&sntz=1&usg=AFQjCNHrZqjkvaFdKwMdP3GTShZBWhJdzQ)
 
 ## [[Realtime Spectrum Plot Demo using FFT|Realtime Spectrum Plot Demo App]]
 
