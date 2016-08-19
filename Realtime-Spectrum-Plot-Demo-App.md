@@ -1,0 +1,1 @@
+For demonstration purposes a realtime spectrum plot based on Jack Audio Connection Kit (JACK) and SDL1 has been created.
