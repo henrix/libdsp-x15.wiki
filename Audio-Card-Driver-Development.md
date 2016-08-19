@@ -7,3 +7,6 @@ The audio card driver supports all features of the [AD1938 audio codec](http://w
 Moreover the driver supports a maximum sampling rate of 96 kHz with all 8 audio channels active both on [BeagleBone Black/Green](http://beagleboard.org/black) and [BeagleBoard-X15](http://beagleboard.org/x15).<br/>
 
 ![alt text](http://www.creative-technologies.de/wp-content/uploads/2016/02/IMG_02101.jpg)
+
+* References:
+  * [Forked Linux Kernel](https://github.com/henrix/beagle-linux)
