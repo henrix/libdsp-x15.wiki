@@ -26,3 +26,7 @@ This wiki covers my project "Improving the CTAG face2|4 Audio System" and is sep
 * Weekly Reports on [BeagleBoard GSoC Mailing List](https://groups.google.com/forum/#!topic/beagleboard-gsoc/Bsu7GTYk2bM)
 * Final Report on [BeagleBoard GSoC Mailing List](https://groups.google.com/forum/#!topic/beagleboard-gsoc/mvBsQoRO_yI)
 * [Logs](http://logs.nslu2-linux.org/livelogs/beagle-gsoc/) of weekly IRC meeting
+
+## My Mentors
+* Robert Manzke
+* Vladimir Pantelic
