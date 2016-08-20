@@ -1,5 +1,11 @@
 ## [[CTAG face2&#124;4 Audio Card Driver|Audio Card Driver Development]]
-* See [CTAG face2|4 Kernel Compilation Guide](https://github.com/ctag-fh-kiel/ctag-face-2-4/blob/master/docs/Kernel_Compilation_Guide.md)
+1. Compile kernel according to [Kernel_Compilation_Guide in ctag-face-2-4 repo](https://github.com/ctag-fh-kiel/ctag-face-2-4/blob/master/docs/Kernel_Compilation_Guide.md)
+2. Transfer zImage, dtbs, modules/firmware and config to BeagleBoard-X15 SD-Card
+3. Modify/Add uname_r=4.1.18+ to /boot/uEnv.txt
+4. Modify/Add dtb=am57xx-beagle-x15-ctag.dtb to /boot/uEnv.txt
+5. Reboot
+6. Generate initramfs (update-initramfs -c -k $(uname -r)
+7. Reboot (soundcard can be listed with aplay -l)
 
 ## [[libdsp-x15|DSP Library (libdsp-x15) Development]]
 ### Prerequisites
