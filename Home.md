@@ -21,6 +21,7 @@ This wiki covers my project "Improving the CTAG face2|4 Audio System" and is sep
 * [BeagleBoard-X15 SD Card Image]()
 * CTAG face2|4 Audio Card [Website](http://www.creative-technologies.de/linux-based-low-latency-multichannel-audio-system-2/)
 * CTAG face2|4 Audio Card on [Hackaday.io](https://hackaday.io/project/9634-linux-based-low-latency-multichannel-audio-system)
+* CTAG face2|4 Audio Card on [GitHub](https://github.com/ctag-fh-kiel/ctag-face-2-4) (documentation and hardware design files)
 * BeagleBoard GSoC 2016 Projects on [eLinux](http://elinux.org/BeagleBoard/GSoC/2016_Projects#Project:_Porting_the_CTAG_face2.7C4_multichannel_soundcard_drivers_to_BeagleBoard-X15_.28AM5728_SoC.29._Create_library_to_make_use_of_AM5728_DSPs_.28C66x.29.)
 * Weekly Reports on [BeagleBoard GSoC Mailing List](https://groups.google.com/forum/#!topic/beagleboard-gsoc/Bsu7GTYk2bM)
 * Final Report on [BeagleBoard GSoC Mailing List](https://groups.google.com/forum/#!topic/beagleboard-gsoc/mvBsQoRO_yI)
