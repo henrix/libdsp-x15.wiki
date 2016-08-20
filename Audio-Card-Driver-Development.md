@@ -18,8 +18,8 @@ For a detailed explanation of the build process checkout [[Build Instructions|Bu
 ![alt text](http://www.creative-technologies.de/wp-content/uploads/2016/02/IMG_02101.jpg)
 
 ## Issues
-A big problem during my GSoC project was a kernel crash which occurred when sound card is triggered (i.e. sound is played / recorded). The kernel crash is caused due to DSP firmware (dra7-dsp1-fw.xe66) crash and recovery from [remoteproc](https://www.kernel.org/doc/Documentation/remoteproc.txt). It turned out that the kernel crash can be avoided by disabling recovery of remoteproc2 and remoteproc3:
-``` nano /sys/kernel/debug/remoteproc/remoteproc2/recovery ``` and replace enabled with disabled
+A big problem during my GSoC project was a kernel crash which occurred when sound card is triggered (i.e. sound is played / recorded). The kernel crash is caused due to DSP firmware (dra7-dsp1-fw.xe66) crash and recovery from [remoteproc](https://www.kernel.org/doc/Documentation/remoteproc.txt). It turned out that the kernel crash can be avoided by disabling recovery of remoteproc2 and remoteproc3:<br&>
+``` nano /sys/kernel/debug/remoteproc/remoteproc2/recovery ``` and set to "disabled"
 
 ## References
 * [Forked Linux Kernel](https://github.com/henrix/beagle-linux)
