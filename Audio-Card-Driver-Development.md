@@ -11,6 +11,8 @@ Moreover the driver supports a maximum sampling rate of 96 kHz with all 8 audio 
 
 The pin connections diagram between BeagleBoard-X15 and CTAG face2|4 Audio Card can be found [here](https://github.com/henrix/libdsp-x15/blob/master/docs/pins.md).
 
+For detailed explanation of the build process checkout [[Build Instructions|Build Instructions]] page.
+
 ![alt text](http://www.creative-technologies.de/wp-content/uploads/2016/02/IMG_02101.jpg)
 
 ## References
