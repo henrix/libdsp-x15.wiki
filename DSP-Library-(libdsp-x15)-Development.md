@@ -16,7 +16,7 @@ The FFT / IFFT operation expects the following format of input data:
 | (single precision) | (single precision) |
 -------------------------------------------
 ```
-The output data of FFT/IFFT operation has the same format like input data.
+The output data of FFT/IFFT operation has the same format as input data.
 
 **Biquad Filter**:<br/>
 The biquad filter operation uses only real numbers thus the input / output buffer size corresponds to the same number of input / output samples
