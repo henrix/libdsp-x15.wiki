@@ -1,7 +1,11 @@
 For demonstration purposes a realtime spectrum plot based on [Jack Audio Connection Kit (JACK)](http://www.jackaudio.org/) and [SDL1](https://www.libsdl.org/) has been created.
 JACK is configured to use a buffer size of 512 samples and a sample rate of 48 kHz.
-Everytime when JACK callback is executed with new input data, audio data is copied to shared memory between C66x DSPs and host CPU. When data is copied successfully, FFT operation is triggered on DSPs.
+Everytime when JACK callback is executed with new input data, audio data is copied to input buffer of FFT. When data is copied successfully, FFT operation is triggered on DSPs.
 Afterwards the callback for DSP operations assigned to libdsp-x15 is executed with result data which is displayed with SDL1.
+
+## Components
+* [jackclient](https://github.com/henrix/libdsp-x15/blob/master/code/demo-realtime-plot/jackclient.hpp)
+* [display](https://github.com/henrix/libdsp-x15/blob/master/code/demo-realtime-plot/display.hpp)
 
 ## Short Demo Video
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=SrzuvEQXcKM
