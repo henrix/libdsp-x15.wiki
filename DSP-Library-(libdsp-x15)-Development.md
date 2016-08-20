@@ -3,9 +3,9 @@ The development of DSP library libdsp-x15 took place in [this repo](https://gith
 The main component of the shared library is the [API class](https://github.com/henrix/libdsp-x15/blob/master/code/libdsp-x15/API.hpp) which offers functions for preparation and execution of DSP operations. The user space library uses [OpenCL](http://downloads.ti.com/mctools/esd/docs/opencl/index.html) for offloading operations to DSPs and [TI DSPLIB](http://www.ti.com/lit/ug/spru657c/spru657c.pdf) (which implements signal operations on DSPs). For detailed explanation of the build process checkout [[Build Instructions|Build Instructions]] page.
 
 ## Usage
-For a maximum performance the buffers are allocated in a continuous memory area which can be accessed from both host CPU and DSPs thus avoiding an additional copy of data. The allocation of buffers (which of course has to be done before a DSP operation is executed) takes place in prepare<DSP_OPERATION> member functions of API class. Depending on DSP operation the buffers are allocated in different ways:
+For a maximum performance the buffers are allocated in a continuous memory area which can be accessed from both host CPU and DSPs thus avoiding an additional copy of data. The allocation of buffers (which of course has to be done before a DSP operation is executed) takes place in prepare<DSP_OPERATION> member functions of API class. The resulting data of DSP operations is returned with a callback function. Depending on DSP operation the buffers are allocated in different ways:
 
-**FFT / IFFT**:<br/>
+### FFT / IFFT
 FFT / IFFT uses complex samples as input / output data represented by two floating point types. Therefore the buffer size is the double of the value of N.
 The FFT / IFFT operation expects the following format of input data:
 
@@ -20,7 +20,7 @@ The FFT / IFFT operation expects the following format of input data:
 ```
 The output data of FFT/IFFT operation has the same format as input data.
 
-**Biquad Filter**:<br/>
+## Biquad Filter
 The biquad filter operation uses only real numbers thus the input / output buffer size corresponds to the number of input / output samples.
 
 For detailed description of libdsp-x15 checkout the Doxygen generated [API Reference](https://henrix.github.io/libdsp-x15/html/) or the demo applications in this repo.
