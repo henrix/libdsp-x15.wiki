@@ -1,7 +1,7 @@
 Development of DSP library libdsp-x15 took place in [this repo](https://github.com/henrix/libdsp-x15/tree/master/code/libdsp-x15).
 
 ## Usage
-For a maximum performance the buffers are allocated in a continuous memory area which can be accessed from both host CPU and DSPs thus avoiding an additional copy of data. The allocation of buffers takes place in prepare<DSP_OPERATION> member functions of API class. Depending on DSP operation the buffers are allocated in different ways:
+For a maximum performance the buffers are allocated in a continuous memory area which can be accessed from both host CPU and DSPs thus avoiding an additional copy of data. The allocation of buffers (which of course has to be done before a DSP operation is executed) takes place in prepare<DSP_OPERATION> member functions of API class. Depending on DSP operation the buffers are allocated in different ways:
 
 **FFT / IFFT**:<br/>
 FFT / IFFT uses complex samples as input / output data represented by two floating point types. Therefore the buffer size is the double of the value of N.
