@@ -5,7 +5,6 @@
 4. Modify/Add dtb=am57xx-beagle-x15-ctag.dtb to /boot/uEnv.txt
 5. Reboot
 6. Generate initramfs (update-initramfs -c -k $(uname -r)
-7. Reboot (soundcard can be listed with aplay -l)
 
 ## [[libdsp-x15|DSP Library (libdsp-x15) Development]]
 ### Prerequisites
