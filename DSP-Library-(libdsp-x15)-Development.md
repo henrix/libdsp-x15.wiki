@@ -3,6 +3,26 @@ Development of DSP library libdsp-x15 took place in [this repo](https://github.c
   * [TI OpenCL Manual](http://downloads.ti.com/mctools/esd/docs/opencl/index.html)
   * [TI DSPLIB](http://www.google.com/url?q=http%3A%2F%2Fwww.ti.com%2Flit%2Fug%2Fspru657c%2Fspru657c.pdf&sa=D&sntz=1&usg=AFQjCNHrZqjkvaFdKwMdP3GTShZBWhJdzQ)
 
+## Usage
+For a maximum performance the buffers are allocated in a continuous memory area which can be accessed from both host CPU and DSPs thus avoiding an additional copy of data. The allocation of buffers takes place in prepare<DSP_OPERATION> member functions of API class. Depending on DSP operation the buffers are allocated in different ways:
+
+**FFT / IFFT**:<br/>
+FFT / IFFT uses complex samples as input / output data represented by two floating point types. Therefore the buffer size is the double of the value of N.
+The FFT / IFFT operation expects the following format of input data:
+
+```
+-------------------------------------------
+|            input/output sample          |
+|            (double precision)           |
+|-----------------------------------------|
+|      real part     |   imaginary part   |
+| (single precision) | (single precision) |
+-------------------------------------------
+```
+The output data of FFT/IFFT operation has the same format like input data.
+
+**Biquad Filter**:
+
 ## Testing
 ### Fast Fourier Transformation (FFT) / Inverse Fast Fourier Transformation (IFFT)
 In theory a Fourier Transformation transforms a signal in time domain to frequency domain. Every signal represented in frequency domain can be reconstructed to time domain using a Inverse Fourier Transformation.
