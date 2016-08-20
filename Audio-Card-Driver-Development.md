@@ -1,7 +1,7 @@
 ## Development
 For audio card driver development, the [official BeagleBoard Linux kernel](https://github.com/beagleboard/linux) has been [forked](https://github.com/henrix/beagle-linux) and extended.<br/>
 The main components of the driver are:
-* [ASoC Machine Driver](https://github.com/henrix/beagle-linux/blob/4.1/sound/soc/davinci/davinci-ctag-face-2-4.c) (glues together the digital audio interfaces of the CPU and audio codec)
+* [ASoC Machine Driver](https://github.com/henrix/beagle-linux/blob/4.1/sound/soc/davinci/davinci-ctag-face-2-4.c) (glues together digital audio interface (DAI) of CPU and audio codec)
 * [Device Tree](https://github.com/henrix/beagle-linux/blob/4.1/arch/arm/boot/dts/am57xx-beagle-x15-ctag.dts) (configures and loads required kernel modules (e.g. SPI, McASP, ...))<br/>
 
 The clocks are configured differently on BeagleBone Black/Green and BeagleBoard-X15. For this reason the probe() function (which configures CPU / codec clocks) of ASoC Machine Driver had to be modified. Based on the device tree property "bb-device" of node "sound2" the clocks are configured according to hardware device. To be still backwards compatible with the old driver version the BeagleBone Black/Green is selected by default if the device tree property "bb-device" is not set.
