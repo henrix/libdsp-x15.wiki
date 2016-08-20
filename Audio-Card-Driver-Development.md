@@ -1,7 +1,10 @@
+## Development
 For audio card driver development, the [official BeagleBoard Linux kernel](https://github.com/beagleboard/linux) has been [forked](https://github.com/henrix/beagle-linux) and extended.<br/>
 The main components of the driver are:
 * [ASoC Machine Driver](https://github.com/henrix/beagle-linux/blob/4.1/sound/soc/davinci/davinci-ctag-face-2-4.c) (glues together the digital audio interfaces of the CPU and audio codec)
 * [Device Tree](https://github.com/henrix/beagle-linux/blob/4.1/arch/arm/boot/dts/am57xx-beagle-x15-ctag.dts) (configures and loads required kernel modules (e.g. SPI, McASP, ...))<br/>
+
+The clocks are configured differently on BeagleBone Black/Green and BeagleBoard-X15. For this reason the probe() function (which configures CPU / codec clocks) of ASoC Machine Driver had to be modified. Based on the device tree property "bb-device" of node "sound2" the clocks are configured correctly according to hardware device. To be still backwards compatible with the old driver version the BeagleBone Black/Green is selected by default if the device tree property "bb-device" is not set.
 
 The audio card driver supports all features of the [AD1938 audio codec](http://www.analog.com/media/en/technical-documentation/data-sheets/AD1938.pdf) (e.g. playback de-emphasis, ADC high pass, ...).<br/>
 Moreover the driver supports a maximum sampling rate of 96 kHz with all 8 audio channels active both on [BeagleBone Black/Green](http://beagleboard.org/black) and [BeagleBoard-X15](http://beagleboard.org/x15).<br/>
