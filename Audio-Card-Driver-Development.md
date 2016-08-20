@@ -13,9 +13,13 @@ The (3) new commits I have made to the forked kernel in my Google Summer of Code
 
 The pin connections diagram between BeagleBoard-X15 and CTAG face2|4 Audio Card can be found [here](https://github.com/henrix/libdsp-x15/blob/master/docs/pins.md).
 
-For detailed explanation of the build process checkout [[Build Instructions|Build Instructions]] page.
+For a detailed explanation of the build process checkout [[Build Instructions|Build Instructions]] page.
 
 ![alt text](http://www.creative-technologies.de/wp-content/uploads/2016/02/IMG_02101.jpg)
+
+## Issues
+A big problem during my GSoC project was a kernel crash which occurred when sound card is triggered (i.e. sound is played / recorded). The kernel crash is caused due to DSP firmware (dra7-dsp1-fw.xe66) crash and recovery from [remoteproc](https://www.kernel.org/doc/Documentation/remoteproc.txt). It turned out that the kernel crash can be avoided by disabling recovery of remoteproc2 and remoteproc3:
+``` nano /sys/kernel/debug/remoteproc/remoteproc2/recovery ``` and replace enabled with disabled
 
 ## References
 * [Forked Linux Kernel](https://github.com/henrix/beagle-linux)
