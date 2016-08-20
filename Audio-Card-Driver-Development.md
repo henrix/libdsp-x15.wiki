@@ -10,5 +10,6 @@ The pin connections diagram between BeagleBoard-X15 and CTAG face2|4 Audio Card 
 
 ![alt text](http://www.creative-technologies.de/wp-content/uploads/2016/02/IMG_02101.jpg)
 
-* References:
-  * [Forked Linux Kernel](https://github.com/henrix/beagle-linux)
+## References:
+* [Forked Linux Kernel](https://github.com/henrix/beagle-linux)
+* [Pin Connections](https://github.com/henrix/libdsp-x15/blob/master/docs/pins.md)
