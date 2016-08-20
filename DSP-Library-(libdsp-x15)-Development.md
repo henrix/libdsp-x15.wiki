@@ -9,7 +9,7 @@ The FFT / IFFT operation expects the following format of input data:
 
 ```
 -------------------------------------------
-|            input/output sample          |
+|       complex input/output sample       |
 |            (double precision)           |
 |-----------------------------------------|
 |      real part     |   imaginary part   |
