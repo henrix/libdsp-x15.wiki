@@ -20,7 +20,7 @@ The FFT / IFFT operation expects the following format of input data:
 ```
 The output data of FFT/IFFT operation has the same format as input data.
 
-## Biquad Filter
+### Biquad Filter
 The biquad filter operation uses only real numbers thus the input / output buffer size corresponds to the number of input / output samples.
 
 For detailed description of libdsp-x15 checkout the Doxygen generated [API Reference](https://henrix.github.io/libdsp-x15/html/) or the demo applications in this repo.
