@@ -5,6 +5,7 @@
 ### Prerequisites
   * Default [Debian Images](https://rcn-ee.com/rootfs/bb.org/testing/) of BeagleBoard already include all required build tools (e.g. g++, make, opencl, ...).<br/>
 Make sure you get an image before June 2016 (e.g. [2016-05-13 LXQT 4GB](https://rcn-ee.com/rootfs/bb.org/testing/2016-05-13/lxqt-4gb/bbx15-debian-8.4-lxqt-4gb-armhf-2016-05-13-4gb.img.xz)) which is based on Linux 4.1 (OpenCL is not ported to 4.4 yet, thus libdsp-x15 can not be used).
+For execution TI DSPLIB is required which is included in the BeagleBoard-X15 Debian image as well. Simply create a symlink to /usr/share/ti/examples/opencl/dsplib_fft/dsplib.ae66 in code/libdsp-x15.
 
 ### Build Process
 1. ``` git clone https://github.com/henrix/libdsp-x15.git && cd libdsp-x15 ```
