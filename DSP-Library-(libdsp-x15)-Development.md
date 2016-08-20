@@ -1,4 +1,6 @@
-Development of DSP library libdsp-x15 took place in [this repo](https://github.com/henrix/libdsp-x15/tree/master/code/libdsp-x15).
+## Development
+The development of DSP library libdsp-x15 took place in [this repo](https://github.com/henrix/libdsp-x15/tree/master/code/libdsp-x15).
+The main component of the shared library is the [API class](https://github.com/henrix/libdsp-x15/blob/master/code/libdsp-x15/API.hpp) which offers functions for preparation and execution of DSP operations.
 
 ## Usage
 For a maximum performance the buffers are allocated in a continuous memory area which can be accessed from both host CPU and DSPs thus avoiding an additional copy of data. The allocation of buffers (which of course has to be done before a DSP operation is executed) takes place in prepare<DSP_OPERATION> member functions of API class. Depending on DSP operation the buffers are allocated in different ways:
@@ -21,6 +23,8 @@ The output data of FFT/IFFT operation has the same format as input data.
 **Biquad Filter**:<br/>
 The biquad filter operation uses only real numbers thus the input / output buffer size corresponds to the number of input / output samples
 
+For detailed description of libdsp-x15 checkout the Doxygen generated [API Reference](https://henrix.github.io/libdsp-x15/html/).
+
 ## Testing
 ### Fast Fourier Transformation (FFT) / Inverse Fast Fourier Transformation (IFFT)
 In theory a Fourier Transformation transforms a signal in time domain to frequency domain. Every signal represented in frequency domain can be reconstructed to time domain using a Inverse Fourier Transformation.
@@ -30,5 +34,6 @@ To test both operations in a single test a sine signal has been generated, trans
 The biquad filter operation has been tested similar like FFT/IFFT. A sine signal with a frequency of 1 kHz has been generated and copied to the input buffer of biquad filter operation. The biquad filter has been configured with a cutoff frequency of 200 Hz. The plot of input / output signal can be found [here](https://github.com/henrix/libdsp-x15/blob/master/test/FILTER_BIQUAD_Plot.m). For more information check out the [[Multichannel Crossover Demo|Multichannel Crossover Demo]] page.
 
 ## References
+* [API Reference](https://henrix.github.io/libdsp-x15/html/)
 * [TI OpenCL Manual](http://downloads.ti.com/mctools/esd/docs/opencl/index.html)
-* [TI DSPLIB](http://www.google.com/url?q=http%3A%2F%2Fwww.ti.com%2Flit%2Fug%2Fspru657c%2Fspru657c.pdf&sa=D&sntz=1&usg=AFQjCNHrZqjkvaFdKwMdP3GTShZBWhJdzQ)
+* [TI DSPLIB](http://www.ti.com/lit/ug/spru657c/spru657c.pdf)
