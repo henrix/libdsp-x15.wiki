@@ -31,7 +31,7 @@ In theory a Fourier Transformation transforms a signal in time domain to frequen
 To test both operations in a single test a sine signal has been generated, transformed to frequency domain using FFT and reconstructed using IFFT. For evaluation of the test all signals has been plotted (see [here](https://github.com/henrix/libdsp-x15/blob/master/test/fft_test_sine.pdf)) using [GNU Octave](https://www.gnu.org/software/octave/).
 
 ### Biquad Filter
-The biquad filter operation has been tested similar like FFT/IFFT. A sine signal with a frequency of 1 kHz has been generated and copied to the input buffer of biquad filter operation. The biquad filter has been configured with a cutoff frequency of 200 Hz. The plot of input / output signal can be found [here](https://github.com/henrix/libdsp-x15/blob/master/test/FILTER_BIQUAD_Plot.m). For more information check out the [[Multichannel Crossover Demo|Multichannel Crossover Demo]] page.
+The biquad filter operation has been tested similar like FFT/IFFT. A sine signal with a frequency of 1 kHz has been generated and copied to the input buffer of biquad filter operation. The biquad filter has been configured with a cutoff frequency of 200 Hz. The plot of input / output signal can be found [here](https://github.com/henrix/libdsp-x15/blob/master/test/filter_biquad_test.pdf). For more information check out the [[Multichannel Crossover Demo|Multichannel Crossover Demo]] page.
 
 ## References
 * [API Reference](https://henrix.github.io/libdsp-x15/html/)
