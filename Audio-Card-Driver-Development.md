@@ -6,6 +6,8 @@ The main components of the driver are:
 The audio card driver supports all features of the [AD1938 audio codec](http://www.analog.com/media/en/technical-documentation/data-sheets/AD1938.pdf) (e.g. playback de-emphasis, ADC high pass, ...).<br/>
 Moreover the driver supports a maximum sampling rate of 96 kHz with all 8 audio channels active both on [BeagleBone Black/Green](http://beagleboard.org/black) and [BeagleBoard-X15](http://beagleboard.org/x15).<br/>
 
+The pin connections diagram between BeagleBoard-X15 and CTAG face2|4 Audio Card can be found [here](https://github.com/henrix/libdsp-x15/blob/master/docs/pins.md).
+
 ![alt text](http://www.creative-technologies.de/wp-content/uploads/2016/02/IMG_02101.jpg)
 
 * References:
