@@ -1,4 +1,4 @@
-## [[CTAG face2&#124;4 Audio Card|Audio Card Driver Development]]
+## [[CTAG face2&#124;4 Audio Card|https://github.com/henrix/libdsp-x15/wiki/CTAG-face2%7C4-Audio-Card-Driver]]
 ### Hardware
 For connecting the BeagleBoard-X15 and CTAG face2|4 Audio Card an extension cape has been created by my mentor Robert Manzke. All hardware design files (created with KiCAD) can be found on [CTAG face2|4 GitHub repo](https://github.com/ctag-fh-kiel/ctag-face-2-4).
 
@@ -10,7 +10,7 @@ For connecting the BeagleBoard-X15 and CTAG face2|4 Audio Card an extension cape
 5. Reboot
 6. Generate initramfs (update-initramfs -c -k $(uname -r)
 
-## [[DSP Library (libdsp-x15)|DSP Library (libdsp-x15) Development]]
+## [[DSP Library (libdsp-x15)|DSP Library (libdsp-x15)]]
 ### Prerequisites
 Default [Debian Images](https://rcn-ee.com/rootfs/bb.org/testing/) of BeagleBoard already include all required build tools (e.g. g++, make, opencl, ...).
 Make sure you get an image before June 2016 (e.g. [2016-05-13 LXQT 4GB](https://rcn-ee.com/rootfs/bb.org/testing/2016-05-13/lxqt-4gb/bbx15-debian-8.4-lxqt-4gb-armhf-2016-05-13-4gb.img.xz)) which is based on Linux 4.1 (OpenCL is not ported to 4.4 yet, thus libdsp-x15 can not be used).
@@ -21,7 +21,7 @@ For execution TI DSPLIB is required which is included in the BeagleBoard-X15 Deb
 2. ``` cd code/libdsp-x15 ```
 3. ``` make ```
 
-## [[Realtime Spectrum Plot Demo App|Realtime Spectrum Plot Demo App]]
+## [[Realtime Spectrum Plot Demo|Realtime Spectrum Plot Demo]]
 ### Prerequisites
   * libdsp-x15.so (see above)
   * JACK (without d-bus):
@@ -43,7 +43,7 @@ For execution TI DSPLIB is required which is included in the BeagleBoard-X15 Deb
 2. ``` cd code/demo-libdsp-x15 ```
 3. ``` make ```
 
-## [[Multichannel Crossover Demo App|Multichannel Crossover Demo]]
+## [[Multichannel Crossover Demo|Multichannel Crossover Demo]]
 ### Prerequisites
   * libdsp-x15.so (see above)
   * JACK (see above)
