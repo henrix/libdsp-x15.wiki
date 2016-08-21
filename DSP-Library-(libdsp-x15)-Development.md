@@ -35,5 +35,7 @@ The biquad filter operation has been tested similar like FFT/IFFT. A sine signal
 
 ## References
 * [API Reference](https://henrix.github.io/libdsp-x15/html/)
+
+## Important Sources
 * [TI OpenCL Manual](http://downloads.ti.com/mctools/esd/docs/opencl/index.html)
 * [TI DSPLIB](http://www.ti.com/lit/ug/spru657c/spru657c.pdf)
