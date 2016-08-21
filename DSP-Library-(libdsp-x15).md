@@ -4,7 +4,7 @@ The main component of the shared library is the [API class](https://github.com/h
 
 ## Components
 * [API class](https://henrix.github.io/libdsp-x15/html/classAPI.html) - Implements buffer allocation, execution of DSP operations, ...
-* [CallbackResponse](https://henrix.github.io/libdsp-x15/html/classCallbackResponse.html) - Encapsulates result data of DSP operation
+* [CallbackResponse class](https://henrix.github.io/libdsp-x15/html/classCallbackResponse.html) - Encapsulates result data of DSP operation
 
 ## Usage
 For a maximum performance the buffers are allocated in a continuous memory area which can be accessed from both host CPU and DSPs thus avoiding an additional copy of data. The resulting data of DSP operations is encapsulated in [CallbackResponse](https://github.com/henrix/libdsp-x15/blob/master/code/libdsp-x15/CallbackResponse.hpp) object and returned in a callback function which has to be passed to [constructor](https://henrix.github.io/libdsp-x15/html/classAPI.html#ae93802268ffee08b6d347543666e1f35) of API class. Moreover the CallbackResponse object includes type of DSP operation, size of resulting data and pointer to resulting data array. The allocation of buffers (which of course has to be done before a DSP operation is executed) takes place in prepare<DSP_OPERATION> member functions of API class. Depending on DSP operation the buffers are allocated in different ways:
