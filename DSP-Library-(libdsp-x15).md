@@ -42,6 +42,7 @@ The biquad filter operation has been tested similar like FFT/IFFT. A sine signal
 Currently libdsp-x15 only offers FFT, IFFT and biquad filter operation. There are already declarations of real FIR (finite impulse response) filter and IIR (infinite impulse response) filter operation but not implemented yet. In the future I want to implement these operations as well. Moreover I want to improve synchronizing mechanism for DSP tasks (i.e. intelligent deploying of different OpenCL kernels to DSPs).
 
 ## References
+* [Source Code](https://github.com/henrix/libdsp-x15/tree/master/code/libdsp-x15)
 * [API Reference](https://henrix.github.io/libdsp-x15/html/)
 
 ## Important Sources
