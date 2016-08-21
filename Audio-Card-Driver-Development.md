@@ -24,3 +24,4 @@ A big problem during my GSoC project was a kernel crash which occurred when soun
 ## References
 * [Forked Linux Kernel](https://github.com/henrix/beagle-linux)
 * [Pin Connections](https://github.com/henrix/libdsp-x15/blob/master/docs/pins.md)
+* [ALSA System on Chip (ASoC)](https://www.kernel.org/doc/Documentation/sound/alsa/soc/overview.txt)
