@@ -10,7 +10,7 @@ The new (modified) driver can be used with both the BeagleBone Black/Green and B
 
 ## [[DSP Library (libdsp-x15)|DSP Library (libdsp-x15) Development]]
 
-## [[Realtime Spectrum Plot Demo using FFT|Realtime Spectrum Plot Demo App]]
+## [[Realtime Spectrum Plot Demo|Realtime Spectrum Plot Demo App]]
 
 ## [[Multichannel Crossover Demo|Multichannel Crossover Demo]]
 
