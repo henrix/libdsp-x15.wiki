@@ -12,8 +12,7 @@ The new (modified) driver can be used with both the BeagleBone Black/Green and B
 
 
 ## [[Realtime Spectrum Plot Demo|Realtime Spectrum Plot Demo App]]
-For demonstration purposes of FFT and CTAG face2|4 Audio Card driver a realtime plot app has been created. For realtime audio i/o a JACK client has been created. Everytime when JACK callback is executed with new audio data, the data is copied to input buffer of FFT and operation is executed on C66x DSPs.
-When DSP callback is called with resulting data of DSP operation, the data is displayed via SDL1.
+For demonstration purposes of FFT operation and CTAG face2|4 Audio Card driver a realtime plot app has been created which uses JACK Audio Connection Kit (JACK) for audio input and SDL1 for GUI. Everytime when JACK callback is executed with new audio data, the data is copied to input buffer of FFT and operation is executed on C66x DSPs. When DSP callback is called with resulting data, the data is displayed via SDL1.
 
 ## [[Multichannel Crossover Demo|Multichannel Crossover Demo]]
 In the end of GSoC an additional idea came up to create a multichannel crossover app which uses a biquad filter operation with different coefficients applied to all audio input channels of CTAG face2|4 Audio Card.
