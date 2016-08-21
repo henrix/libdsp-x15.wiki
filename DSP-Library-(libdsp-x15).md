@@ -32,7 +32,7 @@ For detailed description of libdsp-x15 checkout the Doxygen generated [API Refer
 
 ## Testing
 ### Fast Fourier Transformation (FFT) / Inverse Fast Fourier Transformation (IFFT)
-In theory a Fourier Transformation transforms a signal in time domain to frequency domain. Every signal represented in frequency domain can be reconstructed to time domain using a Inverse Fourier Transformation.
+In theory a Fourier Transformation transforms a signal in time domain to frequency domain. Every signal represented in frequency domain can be reconstructed to time domain using an Inverse Fourier Transformation.
 To test both operations in a single test a sine signal has been generated, transformed to frequency domain using FFT and reconstructed using IFFT. For evaluation of the test all signals has been plotted (see [here](https://github.com/henrix/libdsp-x15/blob/master/test/fft_test_sine.pdf)) using [GNU Octave](https://www.gnu.org/software/octave/).
 
 ### Biquad Filter
