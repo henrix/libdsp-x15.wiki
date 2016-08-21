@@ -17,7 +17,7 @@ To improve the CTAG face2|4 Audio System a user-space library (libdsp-x15) has b
 For more details checkout the [[DSP Library (libdsp-x15)|DSP Library (libdsp-x15)]] page.
 
 ## [[Realtime Spectrum Plot Demo|Realtime Spectrum Plot Demo]]
-For demonstration purposes of FFT operation and CTAG face2|4 Audio Card driver a realtime plot app has been created which uses JACK Audio Connection Kit (JACK) for audio input and SDL1 for GUI. Everytime when JACK callback is executed with new audio data, the data is copied to input buffer of FFT and operation is executed on C66x DSPs. When DSP callback is called with resulting data, the data is displayed via SDL1. For more details check out the [[Realtime Spectrum Plot Demo|Realtime Spectrum Plot Demo App]] page.
+For demonstration purposes of FFT operation and CTAG face2|4 Audio Card driver a realtime plot app has been created which uses JACK Audio Connection Kit (JACK) for audio input and SDL1 for GUI. Everytime when JACK callback is executed with new audio data, the data is copied to input buffer of FFT and operation is executed on C66x DSPs. When DSP callback is called with resulting data, the data is displayed via SDL1. For more details check out the [[Realtime Spectrum Plot Demo|Realtime Spectrum Plot Demo]] page.
 
 ## [[Multichannel Crossover Demo|Multichannel Crossover Demo]]
 In the end of GSoC an additional idea came up to create a multichannel crossover app which uses a biquad filter operation with different coefficients applied to all audio input channels of CTAG face2|4 Audio Card.
