@@ -4,7 +4,7 @@ Everytime when JACK callback is executed with new input data, audio data is copi
 Afterwards the callback for DSP operations assigned to libdsp-x15 is executed with result data which is displayed with SDL1.
 
 ## Components
-* [jackclient](https://github.com/henrix/libdsp-x15/blob/master/code/demo-realtime-plot/jackclient.hpp) - Prepares realtime audio input / output via JACK 
+* [jackclient](https://github.com/henrix/libdsp-x15/blob/master/code/demo-realtime-plot/jackclient.hpp) - Used for realtime audio i/o via JACK 
 * [display](https://github.com/henrix/libdsp-x15/blob/master/code/demo-realtime-plot/display.hpp) - Creates window and displays amplitude spectrum
 
 ## Short Demo Video
