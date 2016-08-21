@@ -24,4 +24,11 @@ A big problem during my GSoC project was a kernel crash which occurred when soun
 ## References
 * [Forked Linux Kernel](https://github.com/henrix/beagle-linux)
 * [Pin Connections](https://github.com/henrix/libdsp-x15/blob/master/docs/pins.md)
+
+## Important Sources
 * [ALSA System on Chip (ASoC)](https://www.kernel.org/doc/Documentation/sound/alsa/soc/overview.txt)
+* BeagleBoard-X15 on [GitHub](https://github.com/beagleboard/beagleboard-x15)
+* BeagleBoard-X15 on [eLinux](http://elinux.org/Beagleboard:BeagleBoard-X15)
+* [AM572x Datasheet](http://www.ti.com/lit/ds/symlink/am5728.pdf)
+* [AM572x Technical Reference Manual](http://www.ti.com/lit/ug/spruhz6f/spruhz6f.pdf)
+* [AM572x General Purpose EVM HW User Guide](http://processors.wiki.ti.com/index.php/AM572x_General_Purpose_EVM_HW_User_Guide)
