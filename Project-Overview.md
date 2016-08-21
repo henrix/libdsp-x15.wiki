@@ -16,7 +16,8 @@ For demonstration purposes of FFT and CTAG face2|4 Audio Card driver a realtime 
 When DSP callback is called with resulting data of DSP operation, the data is displayed via SDL1.
 
 ## [[Multichannel Crossover Demo|Multichannel Crossover Demo]]
-Unfortunately the Multichannel Crossover Demo App couldn't be finished in my Google Summer of Code project due to problems with realtime audio input (with a generated sine the biquad filter operation works fine as you can see [here](https://github.com/henrix/libdsp-x15/blob/master/test/filter_biquad_test.pdf)).
+In the end of GSoC an additional idea came up to create a multichannel crossover app which uses a biquad filter operation with different coefficients applied to all audio input channels of CTAG face2|4 Audio Card.
+Unfortunately the Multichannel Crossover Demo App couldn't be finished in my Google Summer of Code project due to problems when using realtime audio input via JACK (with a generated sine the biquad filter operation works fine as you can see [here](https://github.com/henrix/libdsp-x15/blob/master/test/filter_biquad_test.pdf)).
 
 ## Important Sources
 * BeagleBoard-X15 on [GitHub](https://github.com/beagleboard/beagleboard-x15)
