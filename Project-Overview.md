@@ -29,5 +29,3 @@ Unfortunately the Multichannel Crossover Demo App couldn't be finished in my Goo
 * [AM572x Datasheet](http://www.ti.com/lit/ds/symlink/am5728.pdf)
 * [AM572x Technical Reference Manual](http://www.ti.com/lit/ug/spruhz6f/spruhz6f.pdf)
 * [AM572x General Purpose EVM HW User Guide](http://processors.wiki.ti.com/index.php/AM572x_General_Purpose_EVM_HW_User_Guide)
-* [TI DSP Library Programmer's Reference](http://www.ti.com/lit/ug/sprueb8b/sprueb8b.pdf)
-* [TI OpenCL](http://downloads.ti.com/mctools/esd/docs/opencl/index.html)
