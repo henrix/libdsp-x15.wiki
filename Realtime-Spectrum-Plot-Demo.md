@@ -13,3 +13,10 @@ The following video is a screencast which shows the realtime spectrum plot app i
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=SrzuvEQXcKM
 " target="_blank"><img src="http://img.youtube.com/vi/SrzuvEQXcKM/0.jpg" 
 alt="Realtime Spectrum Plot Demo Video" width="240" height="180" border="10" /></a>
+
+## References
+* [Source Code](https://github.com/henrix/libdsp-x15/tree/master/code/demo-realtime-plot)
+
+## Important Sources
+* [JACK Audio Connection Kit (JACK)](http://www.jackaudio.org/)
+* [Simple DirectMedia Layer (SDL)](https://www.libsdl.org/)
