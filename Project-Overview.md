@@ -1,5 +1,5 @@
 ## Introduction
-Of course all project parts can be built manually which is explained in the [[Build Instructions|Build Instructions]] page. For a quick setup and easy usage a [SD-Card image]() for BeagleBoard-X15 has been created which includes all project components ready for testing and experimenting.
+Of course all project parts can be built manually which is explained on the [[Build Instructions|Build Instructions]] page. For a quick setup and easy usage a [SD-Card image]() for BeagleBoard-X15 has been created which includes all project components ready for testing and experimenting.
 The git repo with all components is located in ~/git/libdsp-x15 directory of user debian.
 A short description of the project components can be found below.
 For more details checkout the single wiki pages.
