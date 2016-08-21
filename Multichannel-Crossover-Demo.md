@@ -17,3 +17,6 @@ Currently the demo app works with a generated input signal only. If JACK is used
 
 ## References
 * [Source Code](https://github.com/henrix/libdsp-x15/tree/master/code/demo-multichannel-crossover)
+
+## Important Sources
+* [Biquad calculator v2](http://www.earlevel.com/main/2013/10/13/biquad-calculator-v2/)
