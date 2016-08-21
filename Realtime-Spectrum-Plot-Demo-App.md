@@ -8,7 +8,7 @@ Afterwards the callback for DSP operations assigned to libdsp-x15 is executed wi
 * [display](https://github.com/henrix/libdsp-x15/blob/master/code/demo-realtime-plot/display.hpp) - Creates window and displays amplitude spectrum
 
 ## Short Demo Video
-The following video is a screencast which shows the realtime spectrum plot app in action. With a function generator a sine signal is generated (left window) and connected to CTAG face2|4 audio input. The right window shows a VNC connection to BeagleBoard-X15 where the spectrum plot app is running.
+The following video is a screencast which shows the realtime spectrum plot app in action. With a function generator a sine signal is generated (left window) and connected to CTAG face2|4 audio input. The right window shows a VNC connection to BeagleBoard-X15 where the spectrum plot app is running.<br/>
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=SrzuvEQXcKM
 " target="_blank"><img src="http://img.youtube.com/vi/SrzuvEQXcKM/0.jpg" 
 alt="Realtime Spectrum Plot Demo Video" width="240" height="180" border="10" /></a>
