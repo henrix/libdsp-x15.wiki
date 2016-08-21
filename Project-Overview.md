@@ -10,9 +10,13 @@ The new (modified) driver can be used with both the BeagleBone Black/Green and B
 
 ## [[DSP Library (libdsp-x15)|DSP Library (libdsp-x15) Development]]
 
+
 ## [[Realtime Spectrum Plot Demo|Realtime Spectrum Plot Demo App]]
+For demonstration purposes of FFT and CTAG face2|4 Audio Card driver a realtime plot app has been created. For realtime audio i/o a JACK client has been created. Everytime when JACK callback is executed with new audio data, the data is copied to input buffer of FFT and operation is executed on C66x DSPs.
+When DSP callback is called with resulting data of DSP operation, the data is displayed via SDL1.
 
 ## [[Multichannel Crossover Demo|Multichannel Crossover Demo]]
+Unfortunately the Multichannel Crossover Demo App couldn't be finished in my Google Summer of Code project due to problems with realtime audio input (with a generated sine the biquad filter operation works fine as you can see [here](https://github.com/henrix/libdsp-x15/blob/master/test/filter_biquad_test.pdf)).
 
 ## Important Sources
 * BeagleBoard-X15 on [GitHub](https://github.com/beagleboard/beagleboard-x15)
