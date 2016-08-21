@@ -14,3 +14,6 @@ A plot of the test can be found [here](https://github.com/henrix/libdsp-x15/blob
 
 ## Problem with realtime audio input
 Currently the demo app works with a generated input signal only. If JACK is used for realtime audio input, the output of the biquad filter is wrong. This is one [issue](https://github.com/henrix/libdsp-x15/issues/2) I want to fix in the future.
+
+## References
+* [Source Code](https://github.com/henrix/libdsp-x15/tree/master/code/demo-multichannel-crossover)
