@@ -1,4 +1,8 @@
-## [[CTAG face2&#124;4 Audio Card Driver|Audio Card Driver Development]]
+## [[CTAG face2&#124;4 Audio Card|Audio Card Driver Development]]
+### Hardware
+For connecting the BeagleBoard-X15 and CTAG face2|4 Audio Card an extension cape has been created by my mentor Robert Manzke. All hardware design files (created with KiCAD) can be found on [CTAG face2|4 GitHub repo](https://github.com/ctag-fh-kiel/ctag-face-2-4).
+
+### Linux Driver
 1. Compile kernel according to [Kernel_Compilation_Guide in ctag-face-2-4 repo](https://github.com/ctag-fh-kiel/ctag-face-2-4/blob/master/docs/Kernel_Compilation_Guide.md)
 2. Transfer zImage, dtbs, modules/firmware and config to BeagleBoard-X15 SD-Card
 3. Modify/Add uname_r=4.1.18+ to /boot/uEnv.txt
