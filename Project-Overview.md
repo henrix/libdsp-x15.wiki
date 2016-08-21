@@ -22,10 +22,3 @@ For demonstration purposes of FFT operation and CTAG face2|4 Audio Card driver a
 ## [[Multichannel Crossover Demo|Multichannel Crossover Demo]]
 In the end of GSoC an additional idea came up to create a multichannel crossover app which uses a biquad filter operation with different coefficients applied to all audio input channels of CTAG face2|4 Audio Card.
 Unfortunately the Multichannel Crossover Demo App couldn't be finished in my Google Summer of Code project due to problems when using realtime audio input via JACK (with a generated sine the biquad filter operation works fine as you can see [here](https://github.com/henrix/libdsp-x15/blob/master/test/filter_biquad_test.pdf)). After GSoC I want to finish the application as you can see on [[Future Work|Future Work]] page.
-
-## Important Sources
-* BeagleBoard-X15 on [GitHub](https://github.com/beagleboard/beagleboard-x15)
-* BeagleBoard-X15 on [eLinux](http://elinux.org/Beagleboard:BeagleBoard-X15)
-* [AM572x Datasheet](http://www.ti.com/lit/ds/symlink/am5728.pdf)
-* [AM572x Technical Reference Manual](http://www.ti.com/lit/ug/spruhz6f/spruhz6f.pdf)
-* [AM572x General Purpose EVM HW User Guide](http://processors.wiki.ti.com/index.php/AM572x_General_Purpose_EVM_HW_User_Guide)
