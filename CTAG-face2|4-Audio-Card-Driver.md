@@ -27,6 +27,7 @@ A big problem during my GSoC project was a kernel crash which occurred when soun
 
 ## Important Sources
 * [ALSA System on Chip (ASoC)](https://www.kernel.org/doc/Documentation/sound/alsa/soc/overview.txt)
+* [AD1938 Audio Codec](http://www.analog.com/media/en/technical-documentation/data-sheets/AD1938.pdf)
 * BeagleBoard-X15 on [GitHub](https://github.com/beagleboard/beagleboard-x15)
 * BeagleBoard-X15 on [eLinux](http://elinux.org/Beagleboard:BeagleBoard-X15)
 * [AM572x Datasheet](http://www.ti.com/lit/ds/symlink/am5728.pdf)
