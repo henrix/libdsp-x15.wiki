@@ -23,6 +23,7 @@ A big problem during my GSoC project was a kernel crash which occurred when soun
 
 ## References
 * [Forked Linux Kernel](https://github.com/henrix/beagle-linux)
+* [BeagleBoard Pull Request](https://github.com/beagleboard/linux/pull/97)
 * [Pin Connections](https://github.com/henrix/libdsp-x15/blob/master/docs/pins.md)
 * CTAG face2|4 Audio Card hardware and documentation files on [GitHub](https://github.com/ctag-fh-kiel/ctag-face-2-4)
 
