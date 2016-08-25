@@ -9,7 +9,8 @@ The clocks are configured differently on BeagleBone Black/Green and BeagleBoard-
 The audio card driver supports all features of the [AD1938 audio codec](http://www.analog.com/media/en/technical-documentation/data-sheets/AD1938.pdf) (e.g. playback de-emphasis, ADC high pass, ...).<br/>
 Moreover the driver supports a maximum sampling rate of 96 kHz with all 8 audio channels active both on [BeagleBone Black/Green](http://beagleboard.org/black) and [BeagleBoard-X15](http://beagleboard.org/x15).
 
-The (3) new commits I have made to the forked kernel in my Google Summer of Code project can be found [here](https://github.com/henrix/beagle-linux/commits/4.1?author=henrix).
+The (3) new commits I have made to the forked kernel in my Google Summer of Code project can be found [here](https://github.com/henrix/beagle-linux/commits/4.1?author=henrix). 
+Moreover a [pull request](https://github.com/beagleboard/linux/pull/97) has been created for the official BeagleBoard Kernel.
 
 The pin connections diagram between BeagleBoard-X15 and CTAG face2|4 Audio Card can be found [here](https://github.com/henrix/libdsp-x15/blob/master/docs/pins.md).
 
