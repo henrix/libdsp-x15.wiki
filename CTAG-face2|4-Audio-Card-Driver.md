@@ -10,7 +10,7 @@ The audio card driver supports all features of the [AD1938 audio codec](http://w
 Moreover the driver supports a maximum sampling rate of 96 kHz with all 8 audio channels active both on [BeagleBone Black/Green](http://beagleboard.org/black) and [BeagleBoard-X15](http://beagleboard.org/x15).
 
 The (3) new commits I have made to the forked kernel in my Google Summer of Code project can be found [here](https://github.com/henrix/beagle-linux/commits/4.1?author=henrix). 
-Moreover a [pull request](https://github.com/beagleboard/linux/pull/97) has been created for the official BeagleBoard Kernel.
+Moreover a [pull request](https://github.com/beagleboard/linux/pull/104) for the official BeagleBoard Kernel has been created and accepted.
 
 The pin connections diagram between BeagleBoard-X15 and CTAG face2|4 Audio Card can be found [here](https://github.com/henrix/libdsp-x15/blob/master/docs/pins.md).
 
@@ -24,7 +24,7 @@ A big problem during my GSoC project was a kernel crash which occurred when soun
 
 ## References
 * [Forked Linux Kernel](https://github.com/henrix/beagle-linux)
-* [BeagleBoard Pull Request](https://github.com/beagleboard/linux/pull/97)
+* [BeagleBoard Pull Request](https://github.com/beagleboard/linux/pull/104)
 * [Pin Connections](https://github.com/henrix/libdsp-x15/blob/master/docs/pins.md)
 * CTAG face2|4 Audio Card hardware and documentation files on [GitHub](https://github.com/ctag-fh-kiel/ctag-face-2-4)
 
