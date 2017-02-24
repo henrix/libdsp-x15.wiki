@@ -1,6 +1,6 @@
 ## Development
 The development of DSP library libdsp-x15 took place in [this repo](https://github.com/henrix/libdsp-x15/tree/master/code/libdsp-x15).
-The main component of the shared library is the [library class](https://github.com/henrix/libdsp-x15/blob/master/code/libdsp-x15/library.h) which offers functions for preparation and execution of DSP operations. The user space library uses [OpenCL](http://downloads.ti.com/mctools/esd/docs/opencl/index.html) for offloading operations to DSPs and [TI DSPLIB](http://www.ti.com/lit/ug/spru657c/spru657c.pdf) (which implements signal operations on DSPs). For detailed explanation of the build process check out [[Build Instructions|Build Instructions]] page.
+The main component of the shared library is the [API class](https://github.com/henrix/libdsp-x15/blob/master/code/libdsp-x15/library.h) which offers functions for preparation and execution of DSP operations. The user space library uses [OpenCL](http://downloads.ti.com/mctools/esd/docs/opencl/index.html) for offloading operations to DSPs and [TI DSPLIB](http://www.ti.com/lit/ug/spru657c/spru657c.pdf) (which implements signal operations on DSPs). For detailed explanation of the build process check out [[Build Instructions|Build Instructions]] page.
 
 ## Components
 * [API class](https://henrix.github.io/libdsp-x15/html/classAPI.html) - Implements buffer allocation, execution of DSP operations, ...
