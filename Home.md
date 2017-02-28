@@ -11,7 +11,7 @@ This wiki covers my project [Improving the CTAG face2|4 Audio System](https://su
 * [[DSP Library (libdsp-x15)|DSP Library (libdsp-x15)]]
 * [DSP Library (libdsp-x15) API Reference](https://henrix.github.io/libdsp-x15/html/)
 * [[Realtime Spectrum Demo using FFT|Realtime Spectrum Plot Demo]]
-* [[Realtime Filter Demo using Biquad Filter|Multichannel Crossover Demo]]
+* [[Realtime Filter Demo using Biquad Filter|Realtime Filter Demo]]
 * [[Future Work|Future Work]]
 
 ## References
