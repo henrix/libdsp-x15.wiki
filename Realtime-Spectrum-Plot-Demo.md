@@ -1,3 +1,5 @@
+**Note: The new demo version is based on QT now. Moreover I had to use VNC to do a screen capture, thus the fps is quite low.**
+
 For demonstration purposes a realtime spectrum plot based on [Jack Audio Connection Kit (JACK)](http://www.jackaudio.org/) and [SDL1](https://www.libsdl.org/) has been created.
 JACK is configured to use a buffer size of 512 samples and a sample rate of 48 kHz.
 Everytime when JACK callback is executed with new input data, audio data is copied to input buffer of FFT. When data is copied successfully, FFT operation is triggered on DSPs.
